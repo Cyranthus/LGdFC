@@ -530,7 +530,7 @@
       "info": {
         "id": "sonnet",
         "displayName": "Sonnet",
-        "description": "Sonnet 5 · Efficient for routine tasks · $3/$15 per Mtok"
+        "description": "Sonnet 5 · Efficient for routine tasks · $2/$10 per Mtok"
       },
       "configuredModelId": "96fa53c9-cddb-4ad1-aab3-c567cf294670",
       "configuredAt": 1787132503848
@@ -554,16 +554,6 @@
       },
       "configuredModelId": "6604dac7-cc34-4857-b692-fa7f87a13189",
       "configuredAt": 1792594723409
-    },
-    {
-      "providerId": "1097d458-0a0b-4a18-9406-d474b127b102",
-      "info": {
-        "id": "claude-fable-5-1[1m]",
-        "displayName": "Fable",
-        "description": "Fable 5.1 · Most capable for your hardest and longest-running tasks"
-      },
-      "configuredModelId": "85f99b4c-9c64-404c-b82a-ec88d0d7960a",
-      "configuredAt": 1792669325911
     }
   ],
   "backends": {
