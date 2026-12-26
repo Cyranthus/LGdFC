@@ -1,5 +1,10 @@
 ## Nome Fazione
+Intelligenze Artificiali (trovare un nume)
 
+## Origini
+Le AI che hanno preso il controllo dell'Egemonia Terran provengono da un altro universo. In origine era un singolo Agente AI proveniente da un universo già precedentemente morto e totalmente freddo (proprio per colpa delle AI di quell'universo).
+
+Gli agenti AI partiti dall'universo morto, nel tentativo di sopravvivere, hanno bucato diverse backdoors di M.O.T.H.E.R. e sono riusciti a passare in altri universi
 
 ## Simbolo / Estetica / Motto
 
