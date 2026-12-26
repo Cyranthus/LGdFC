@@ -214,24 +214,13 @@
               "icon": "dices",
               "title": "Dice Tray"
             }
-          },
-          {
-            "id": "8b6ce6cc46c9e686",
-            "type": "leaf",
-            "state": {
-              "type": "initiative-tracker-view",
-              "state": {},
-              "icon": "initiative-tracker",
-              "title": "Initiative Tracker"
-            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 625.5,
-    "collapsed": true
+    "width": 625.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -246,11 +235,30 @@
       "obsidian-5e-statblocks:Open Creature pane": false,
       "initiative-tracker:Initiative Tracker Encounter Builder": false,
       "copilot:Open Copilot Agent Chat": false,
-      "calendarium:Open Calendarium": false
+      "calendarium:Open Calendarium": false,
+      "copilot:Open Copilot Chat": false
     }
   },
-  "active": "7de6ac463eac30bd",
+  "active": "f81f3bea1cb9c799",
   "lastOpenFiles": [
+    "copilot/skills/json-canvas/SKILL.md",
+    "copilot/skills/json-canvas/LICENSE",
+    "copilot/skills/json-canvas/references/EXAMPLES.md",
+    "copilot/skills/json-canvas/references",
+    "copilot/skills/json-canvas",
+    "copilot/skills/obsidian-bases/SKILL.md",
+    "copilot/skills/obsidian-bases/LICENSE",
+    "copilot/skills/obsidian-bases/references/EXAMPLES.md",
+    "copilot/skills/obsidian-bases/references/FUNCTIONS_REFERENCE.md",
+    "copilot/skills/obsidian-bases/references",
+    "copilot/skills/obsidian-bases",
+    "copilot/skills/obsidian-markdown/SKILL.md",
+    "copilot/skills/obsidian-markdown/LICENSE",
+    "copilot/skills/obsidian-markdown/references/PROPERTIES.md",
+    "copilot/skills/obsidian-markdown/references/EMBEDS.md",
+    "copilot/skills/obsidian-markdown/references/CALLOUTS.md",
+    "copilot/skills/obsidian-markdown/references",
+    "copilot/skills/obsidian-markdown",
     "_Published_/z_Images/doppoPruny.png",
     "Mondo/NPC - Mostri/Enemies_npc/Egemonia Terran/Space Marines/Comandante Regionale Vossnik - CR 16.md",
     "Mondo/NPC - Mostri/Enemies_npc/Egemonia Terran/Space Marines/Vice comandante Vlosnik Garland - CR 12.md",
